@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QRSnap — Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #fff;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    h1 { font-size: 28px; font-weight: 700; color: #302b63; margin-bottom: 8px; }
+    h2 { font-size: 18px; font-weight: 600; margin: 36px 0 10px; }
+    p  { margin-bottom: 14px; color: #333; }
+
+    .subtitle {
+      font-size: 14px;
+      color: #999;
+      margin-bottom: 48px;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 13px;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>QRSnap</h1>
+  <p class="subtitle">Privacy Policy &mdash; last updated March 2026</p>
+
+  <h2>Overview</h2>
+  <p>
+    QRSnap is a Chrome browser extension that generates a QR code for the page you are currently
+    browsing — one click to download or copy as a PNG. This page describes how the extension handles data.
+  </p>
+
+  <h2>Data collection</h2>
+  <p>
+    QRSnap does <strong>not</strong> collect, transmit, or store any personal data.
+    No analytics, no tracking, and no external requests of any kind are made by the extension.
+  </p>
+
+  <h2>What the extension does locally</h2>
+  <p>
+    When you open the popup, the extension reads the URL and title of your active tab using
+    <code>chrome.tabs.query</code>. This information is used solely to generate the QR code
+    and share card image inside your browser. Nothing is sent to any server — QR generation
+    happens entirely on-device using the <code>qrcode</code> library bundled with the extension.
+  </p>
+  <p>
+    The generated image exists only in memory for the duration the popup is open. Closing the
+    popup discards it. No data is written to disk, cookies, or any storage mechanism.
+  </p>
+
+  <h2>Permissions</h2>
+  <p>
+    The extension requests a single Chrome permission:
+  </p>
+  <ul style="margin: 0 0 14px 24px; color: #333;">
+    <li><strong>activeTab</strong> — to read the URL and title of the tab you have open at the moment you click the extension icon. Access is granted only for that single user gesture and does not persist.</li>
+  </ul>
+  <p>No other permissions are requested or used.</p>
+
+  <h2>Third-party services</h2>
+  <p>QRSnap does not use any third-party services, SDKs, or analytics libraries.</p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have questions, open an issue on
+    <a href="https://github.com/kuldarim/qrsnap" style="color: #302b63;">GitHub</a>.
+  </p>
+
+  <footer>
+    &copy; 2026 QRSnap &mdash; <a href="https://github.com/kuldarim/qrsnap" style="color: #bbb;">GitHub</a>
+  </footer>
+
+</body>
+</html>
